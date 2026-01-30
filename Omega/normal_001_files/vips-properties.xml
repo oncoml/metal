@@ -1,0 +1,557 @@
+<?xml version="1.0"?>
+<image xmlns="http://www.vips.ecs.soton.ac.uk//dzsave" date="2023-11-14T09:32:10.717258-05" version="8.14.5">
+  <properties>
+    <property>
+      <name>width</name>
+      <value type="gint">97792</value>
+    </property>
+    <property>
+      <name>height</name>
+      <value type="gint">221184</value>
+    </property>
+    <property>
+      <name>bands</name>
+      <value type="gint">4</value>
+    </property>
+    <property>
+      <name>xoffset</name>
+      <value type="gint">0</value>
+    </property>
+    <property>
+      <name>yoffset</name>
+      <value type="gint">0</value>
+    </property>
+    <property>
+      <name>xres</name>
+      <value type="gdouble">4113.6350547524826</value>
+    </property>
+    <property>
+      <name>yres</name>
+      <value type="gdouble">4113.6350547524826</value>
+    </property>
+    <property>
+      <name>vips-loader</name>
+      <value type="VipsRefString">openslideload</value>
+    </property>
+    <property>
+      <name>slide-level</name>
+      <value type="gint">0</value>
+    </property>
+    <property>
+      <name>openslide.level-count</name>
+      <value type="VipsRefString">10</value>
+    </property>
+    <property>
+      <name>openslide.level[0].downsample</name>
+      <value type="VipsRefString">1</value>
+    </property>
+    <property>
+      <name>openslide.level[0].height</name>
+      <value type="VipsRefString">221184</value>
+    </property>
+    <property>
+      <name>openslide.level[0].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[0].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[0].width</name>
+      <value type="VipsRefString">97792</value>
+    </property>
+    <property>
+      <name>openslide.level[1].downsample</name>
+      <value type="VipsRefString">2</value>
+    </property>
+    <property>
+      <name>openslide.level[1].height</name>
+      <value type="VipsRefString">110592</value>
+    </property>
+    <property>
+      <name>openslide.level[1].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[1].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[1].width</name>
+      <value type="VipsRefString">48896</value>
+    </property>
+    <property>
+      <name>openslide.level[2].downsample</name>
+      <value type="VipsRefString">4</value>
+    </property>
+    <property>
+      <name>openslide.level[2].height</name>
+      <value type="VipsRefString">55296</value>
+    </property>
+    <property>
+      <name>openslide.level[2].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[2].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[2].width</name>
+      <value type="VipsRefString">24448</value>
+    </property>
+    <property>
+      <name>openslide.level[3].downsample</name>
+      <value type="VipsRefString">8</value>
+    </property>
+    <property>
+      <name>openslide.level[3].height</name>
+      <value type="VipsRefString">27648</value>
+    </property>
+    <property>
+      <name>openslide.level[3].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[3].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[3].width</name>
+      <value type="VipsRefString">12224</value>
+    </property>
+    <property>
+      <name>openslide.level[4].downsample</name>
+      <value type="VipsRefString">16</value>
+    </property>
+    <property>
+      <name>openslide.level[4].height</name>
+      <value type="VipsRefString">13824</value>
+    </property>
+    <property>
+      <name>openslide.level[4].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[4].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[4].width</name>
+      <value type="VipsRefString">6112</value>
+    </property>
+    <property>
+      <name>openslide.level[5].downsample</name>
+      <value type="VipsRefString">32</value>
+    </property>
+    <property>
+      <name>openslide.level[5].height</name>
+      <value type="VipsRefString">6912</value>
+    </property>
+    <property>
+      <name>openslide.level[5].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[5].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[5].width</name>
+      <value type="VipsRefString">3056</value>
+    </property>
+    <property>
+      <name>openslide.level[6].downsample</name>
+      <value type="VipsRefString">64</value>
+    </property>
+    <property>
+      <name>openslide.level[6].height</name>
+      <value type="VipsRefString">3456</value>
+    </property>
+    <property>
+      <name>openslide.level[6].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[6].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[6].width</name>
+      <value type="VipsRefString">1528</value>
+    </property>
+    <property>
+      <name>openslide.level[7].downsample</name>
+      <value type="VipsRefString">128</value>
+    </property>
+    <property>
+      <name>openslide.level[7].height</name>
+      <value type="VipsRefString">1728</value>
+    </property>
+    <property>
+      <name>openslide.level[7].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[7].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[7].width</name>
+      <value type="VipsRefString">764</value>
+    </property>
+    <property>
+      <name>openslide.level[8].downsample</name>
+      <value type="VipsRefString">256</value>
+    </property>
+    <property>
+      <name>openslide.level[8].height</name>
+      <value type="VipsRefString">864</value>
+    </property>
+    <property>
+      <name>openslide.level[8].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[8].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[8].width</name>
+      <value type="VipsRefString">382</value>
+    </property>
+    <property>
+      <name>openslide.level[9].downsample</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[9].height</name>
+      <value type="VipsRefString">432</value>
+    </property>
+    <property>
+      <name>openslide.level[9].tile-height</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[9].tile-width</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>openslide.level[9].width</name>
+      <value type="VipsRefString">191</value>
+    </property>
+    <property>
+      <name>openslide.mpp-x</name>
+      <value type="VipsRefString">0.24309399999999998</value>
+    </property>
+    <property>
+      <name>openslide.mpp-y</name>
+      <value type="VipsRefString">0.24309399999999998</value>
+    </property>
+    <property>
+      <name>openslide.quickhash-1</name>
+      <value type="VipsRefString">cc2b83f3fd7391491124031fcf20459a478e424e5a87b66aefcaee48f39973a2</value>
+    </property>
+    <property>
+      <name>openslide.vendor</name>
+      <value type="VipsRefString">philips</value>
+    </property>
+    <property>
+      <name>philips.DICOM_BITS_ALLOCATED</name>
+      <value type="VipsRefString">8</value>
+    </property>
+    <property>
+      <name>philips.DICOM_BITS_STORED</name>
+      <value type="VipsRefString">8</value>
+    </property>
+    <property>
+      <name>philips.DICOM_DERIVATION_DESCRIPTION</name>
+      <value type="VipsRefString">tiff-useBigTIFF=1-useRgb=0-levels=10003,10002,10000,10001-processing=0-q80-sourceFilename="T11-07929-I1-6"</value>
+    </property>
+    <property>
+      <name>philips.DICOM_HIGH_BIT</name>
+      <value type="VipsRefString">7</value>
+    </property>
+    <property>
+      <name>philips.DICOM_LOSSY_IMAGE_COMPRESSION</name>
+      <value type="VipsRefString">01</value>
+    </property>
+    <property>
+      <name>philips.DICOM_LOSSY_IMAGE_COMPRESSION_METHOD</name>
+      <value type="VipsRefString">"PHILIPS_TIFF_1_0"</value>
+    </property>
+    <property>
+      <name>philips.DICOM_LOSSY_IMAGE_COMPRESSION_RATIO</name>
+      <value type="VipsRefString">"3"</value>
+    </property>
+    <property>
+      <name>philips.DICOM_MANUFACTURER</name>
+      <value type="VipsRefString">3D Histech</value>
+    </property>
+    <property>
+      <name>philips.DICOM_PHOTOMETRIC_INTERPRETATION</name>
+      <value type="VipsRefString">RGB</value>
+    </property>
+    <property>
+      <name>philips.DICOM_PIXEL_REPRESENTATION</name>
+      <value type="VipsRefString">0</value>
+    </property>
+    <property>
+      <name>philips.DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.000243094" "0.000243094"</value>
+    </property>
+    <property>
+      <name>philips.DICOM_PLANAR_CONFIGURATION</name>
+      <value type="VipsRefString">0</value>
+    </property>
+    <property>
+      <name>philips.DICOM_SAMPLES_PER_PIXEL</name>
+      <value type="VipsRefString">3</value>
+    </property>
+    <property>
+      <name>philips.DICOM_SOFTWARE_VERSIONS</name>
+      <value type="VipsRefString">"4.0.3"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[0].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.000243902" "0.000243902"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[0].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[0].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">97792</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[0].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">0</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[0].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">221184</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[1].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.000487805" "0.000487805"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[1].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[1].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">49152</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[1].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">1</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[1].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">110592</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[2].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.00097561" "0.00097561"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[2].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[2].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">24576</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[2].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">2</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[2].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">55296</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[3].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.00195122" "0.00195122"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[3].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[3].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">12288</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[3].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">3</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[3].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">27648</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[4].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.00390244" "0.00390244"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[4].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[4].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">6144</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[4].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">4</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[4].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">13824</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[5].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.00780488" "0.00780488"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[5].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[5].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">3072</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[5].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">5</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[5].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">7168</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[6].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.0156098" "0.0156098"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[6].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[6].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">1536</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[6].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">6</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[6].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">3584</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[7].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.0312195" "0.0312195"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[7].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[7].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">1024</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[7].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">7</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[7].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">2048</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[8].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.062439" "0.062439"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[8].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[8].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[8].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">8</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[8].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">1024</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[9].DICOM_PIXEL_SPACING</name>
+      <value type="VipsRefString">"0.124878" "0.124878"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[9].PIIM_DP_PIXEL_DATA_REPRESENTATION_POSITION</name>
+      <value type="VipsRefString">"0" "0" "0"</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[9].PIIM_PIXEL_DATA_REPRESENTATION_COLUMNS</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[9].PIIM_PIXEL_DATA_REPRESENTATION_NUMBER</name>
+      <value type="VipsRefString">9</value>
+    </property>
+    <property>
+      <name>philips.PIIM_PIXEL_DATA_REPRESENTATION_SEQUENCE[9].PIIM_PIXEL_DATA_REPRESENTATION_ROWS</name>
+      <value type="VipsRefString">512</value>
+    </property>
+    <property>
+      <name>philips.PIM_DP_IMAGE_COLUMNS</name>
+      <value type="VipsRefString">97792</value>
+    </property>
+    <property>
+      <name>philips.PIM_DP_IMAGE_ROWS</name>
+      <value type="VipsRefString">221184</value>
+    </property>
+    <property>
+      <name>philips.PIM_DP_IMAGE_TYPE</name>
+      <value type="VipsRefString">WSI</value>
+    </property>
+    <property>
+      <name>philips.PIM_DP_SOURCE_FILE</name>
+      <value type="VipsRefString">%FILENAME%</value>
+    </property>
+    <property>
+      <name>philips.PIM_DP_UFS_INTERFACE_VERSION</name>
+      <value type="VipsRefString">3.0</value>
+    </property>
+    <property>
+      <name>philips.UFS_IMAGE_PIXEL_TRANSFORMATION_METHOD</name>
+      <value type="VipsRefString">0</value>
+    </property>
+    <property>
+      <name>tiff.ResolutionUnit</name>
+      <value type="VipsRefString">inch</value>
+    </property>
+    <property>
+      <name>tiff.Software</name>
+      <value type="VipsRefString">Philips DP v1.0</value>
+    </property>
+    <property>
+      <name>slide-associated-images</name>
+      <value type="VipsRefString">macro</value>
+    </property>
+    <property>
+      <name>vips-sequential</name>
+      <value type="gint">1</value>
+    </property>
+  </properties>
+</image>

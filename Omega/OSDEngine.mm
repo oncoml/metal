@@ -291,8 +291,8 @@ void OSDEngine::zoomAtPoint(float delta, float x, float y) {
     // Apply zoom
     _currentScale += effectiveDelta * _currentScale;
     
-    if (_currentScale < 0.01f) _currentScale = 0.01f;
-    if (_currentScale > 100.0f) _currentScale = 100.0f;
+    if (_currentScale < 0.001f) _currentScale = 0.001f;
+    if (_currentScale > 1000.0f) _currentScale = 1000.0f;
     
     // To zoom toward the mouse, we shift the pan based on the scale change
     float scaleRatio = _currentScale / oldScale;
